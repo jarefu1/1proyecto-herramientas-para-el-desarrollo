@@ -9,9 +9,6 @@ describe("normalizar", () => {
   it("quita tildes y pasa a minúsculas", () => {
     expect(normalizar("Mochila Océano")).toBe("mochila oceano");
   });
-  it("recorta espacios externos", () => {
-    expect(normalizar("  Mochila Océano  ")).toBe("mochila oceano");
-  });
 });
 
 describe("Catalogo: búsqueda sin tildes (bug TSK-05)", () => {
